@@ -1,0 +1,1 @@
+# DEEPHEMOSCAN-Blood-Group-Prediction-via-Fingerprint-Image-Processing
